@@ -1,4 +1,4 @@
-const API_KEY = '1fd6775f7dc6e47c23cf9f95dfc44086';
+const API_KEY = 'Enter Your API Key';
 
 async function getWeather() {
     const cityInput = document.getElementById('cityInput');
